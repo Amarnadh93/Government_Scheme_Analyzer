@@ -1,0 +1,401 @@
+citizen_id,age,annual_income,category,gender,eligible_scheme
+CITZ_0001,58,108369,Student,Female,Low Income Household Assistance
+CITZ_0002,33,167026,Farmer,Male,Farmer Income Support Scheme
+CITZ_0003,61,438323,General,Male,Not Eligible
+CITZ_0004,55,271208,Student,Male,Not Eligible
+CITZ_0005,23,164629,Farmer,Male,Farmer Income Support Scheme
+CITZ_0006,53,154248,General,Female,Not Eligible
+CITZ_0007,32,285514,General,Female,Not Eligible
+CITZ_0008,69,53407,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0009,39,195684,Farmer,Male,Farmer Income Support Scheme
+CITZ_0010,79,450290,Senior,Male,Not Eligible
+CITZ_0011,23,249191,Student,Female,Student Scholarship Scheme
+CITZ_0012,72,230331,General,Female,Not Eligible
+CITZ_0013,69,72780,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0014,80,248461,Student,Female,Not Eligible
+CITZ_0015,71,379588,General,Female,Not Eligible
+CITZ_0016,54,150814,Student,Male,Not Eligible
+CITZ_0017,60,169484,Senior,Male,Senior Citizen Pension Scheme
+CITZ_0018,72,172049,Student,Female,Senior Citizen Pension Scheme
+CITZ_0019,35,287717,Senior,Male,Not Eligible
+CITZ_0020,41,236264,Farmer,Female,Farmer Income Support Scheme
+CITZ_0021,62,408375,Student,Male,Not Eligible
+CITZ_0022,52,432272,Farmer,Male,Not Eligible
+CITZ_0023,47,248943,Senior,Male,Not Eligible
+CITZ_0024,61,220017,Student,Male,Not Eligible
+CITZ_0025,70,66829,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0026,35,84701,Farmer,Female,Farmer Income Support Scheme
+CITZ_0027,31,393638,Disabled,Female,Disability Welfare Scheme
+CITZ_0028,74,387039,Disabled,Male,Disability Welfare Scheme
+CITZ_0029,34,123206,Farmer,Female,Farmer Income Support Scheme
+CITZ_0030,65,356491,Disabled,Female,Disability Welfare Scheme
+CITZ_0031,41,164987,Farmer,Female,Farmer Income Support Scheme
+CITZ_0032,23,446247,Student,Male,Not Eligible
+CITZ_0033,27,378962,Farmer,Female,Not Eligible
+CITZ_0034,56,83306,Disabled,Female,Disability Welfare Scheme
+CITZ_0035,56,295392,General,Female,Not Eligible
+CITZ_0036,80,340049,Student,Male,Not Eligible
+CITZ_0037,61,331527,Senior,Female,Not Eligible
+CITZ_0038,25,203878,Disabled,Male,Disability Welfare Scheme
+CITZ_0039,47,51701,Senior,Male,Low Income Household Assistance
+CITZ_0040,50,105789,Senior,Male,Low Income Household Assistance
+CITZ_0041,27,246038,Farmer,Male,Farmer Income Support Scheme
+CITZ_0042,56,219951,Disabled,Male,Disability Welfare Scheme
+CITZ_0043,25,240306,Senior,Male,Not Eligible
+CITZ_0044,21,176286,General,Male,Not Eligible
+CITZ_0045,23,433730,Disabled,Male,Disability Welfare Scheme
+CITZ_0046,80,448774,General,Male,Not Eligible
+CITZ_0047,26,395899,Disabled,Male,Disability Welfare Scheme
+CITZ_0048,34,326653,General,Female,Not Eligible
+CITZ_0049,79,161043,General,Male,Senior Citizen Pension Scheme
+CITZ_0050,63,213429,Disabled,Female,Disability Welfare Scheme
+CITZ_0051,46,321358,Disabled,Male,Disability Welfare Scheme
+CITZ_0052,33,167806,Student,Female,Not Eligible
+CITZ_0053,19,358443,General,Male,Not Eligible
+CITZ_0054,55,165457,Student,Male,Not Eligible
+CITZ_0055,63,380879,Student,Male,Not Eligible
+CITZ_0056,22,66469,Senior,Male,Low Income Household Assistance
+CITZ_0057,50,174782,Senior,Female,Not Eligible
+CITZ_0058,31,332713,Farmer,Female,Not Eligible
+CITZ_0059,33,461366,Disabled,Female,Disability Welfare Scheme
+CITZ_0060,30,99453,Student,Female,Women Education Support Scheme
+CITZ_0061,40,272077,Disabled,Female,Disability Welfare Scheme
+CITZ_0062,73,432245,Student,Male,Not Eligible
+CITZ_0063,21,261089,Senior,Male,Not Eligible
+CITZ_0064,33,150448,Farmer,Female,Farmer Income Support Scheme
+CITZ_0065,26,271187,Farmer,Female,Farmer Income Support Scheme
+CITZ_0066,47,180970,Student,Female,Not Eligible
+CITZ_0067,69,498773,General,Male,Not Eligible
+CITZ_0068,21,391911,General,Male,Not Eligible
+CITZ_0069,80,98896,Farmer,Male,Senior Citizen Pension Scheme
+CITZ_0070,44,304615,Disabled,Male,Disability Welfare Scheme
+CITZ_0071,73,260260,Student,Male,Not Eligible
+CITZ_0072,42,51130,Disabled,Female,Disability Welfare Scheme
+CITZ_0073,77,461078,Disabled,Female,Disability Welfare Scheme
+CITZ_0074,45,415214,General,Female,Not Eligible
+CITZ_0075,27,149561,Senior,Male,Low Income Household Assistance
+CITZ_0076,79,80662,General,Male,Senior Citizen Pension Scheme
+CITZ_0077,65,214419,Student,Male,Not Eligible
+CITZ_0078,55,299974,General,Male,Not Eligible
+CITZ_0079,21,316248,Student,Male,Not Eligible
+CITZ_0080,22,361969,Student,Male,Not Eligible
+CITZ_0081,43,112855,General,Male,Low Income Household Assistance
+CITZ_0082,55,361699,Student,Male,Not Eligible
+CITZ_0083,44,394652,General,Female,Not Eligible
+CITZ_0084,77,186716,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0085,33,189258,Disabled,Male,Disability Welfare Scheme
+CITZ_0086,60,388428,Senior,Female,Not Eligible
+CITZ_0087,38,444193,Student,Male,Not Eligible
+CITZ_0088,47,375666,General,Male,Not Eligible
+CITZ_0089,22,331875,Farmer,Female,Not Eligible
+CITZ_0090,26,232981,Student,Male,Not Eligible
+CITZ_0091,41,199415,Farmer,Female,Farmer Income Support Scheme
+CITZ_0092,71,334802,Senior,Male,Not Eligible
+CITZ_0093,60,478397,General,Female,Not Eligible
+CITZ_0094,77,397806,Student,Male,Not Eligible
+CITZ_0095,34,110517,Student,Male,Low Income Household Assistance
+CITZ_0096,35,197721,General,Male,Not Eligible
+CITZ_0097,63,229768,Farmer,Female,Not Eligible
+CITZ_0098,50,306131,Senior,Male,Not Eligible
+CITZ_0099,23,382547,Disabled,Female,Disability Welfare Scheme
+CITZ_0100,20,51858,Senior,Male,Low Income Household Assistance
+CITZ_0101,58,187340,Farmer,Female,Farmer Income Support Scheme
+CITZ_0102,53,419972,Disabled,Male,Disability Welfare Scheme
+CITZ_0103,25,89449,Farmer,Male,Farmer Income Support Scheme
+CITZ_0104,71,243575,General,Male,Not Eligible
+CITZ_0105,45,116818,Student,Female,Low Income Household Assistance
+CITZ_0106,41,467397,Student,Female,Not Eligible
+CITZ_0107,31,407599,Farmer,Male,Not Eligible
+CITZ_0108,40,459005,General,Female,Not Eligible
+CITZ_0109,80,375405,Farmer,Male,Not Eligible
+CITZ_0110,73,135197,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0111,19,144036,Senior,Female,Low Income Household Assistance
+CITZ_0112,69,401224,Farmer,Female,Not Eligible
+CITZ_0113,28,462811,Student,Female,Not Eligible
+CITZ_0114,73,70302,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0115,30,478126,Disabled,Female,Disability Welfare Scheme
+CITZ_0116,37,480197,Farmer,Male,Not Eligible
+CITZ_0117,19,396047,Farmer,Female,Not Eligible
+CITZ_0118,39,196068,Student,Female,Not Eligible
+CITZ_0119,40,386321,General,Female,Not Eligible
+CITZ_0120,61,492321,General,Female,Not Eligible
+CITZ_0121,78,64470,Student,Female,Senior Citizen Pension Scheme
+CITZ_0122,29,354396,Senior,Male,Not Eligible
+CITZ_0123,24,362775,Disabled,Female,Disability Welfare Scheme
+CITZ_0124,64,462314,Senior,Female,Not Eligible
+CITZ_0125,56,318132,Student,Female,Not Eligible
+CITZ_0126,75,352298,Farmer,Female,Not Eligible
+CITZ_0127,20,421607,Disabled,Male,Disability Welfare Scheme
+CITZ_0128,51,472843,General,Male,Not Eligible
+CITZ_0129,41,276124,Student,Female,Not Eligible
+CITZ_0130,57,214582,Student,Female,Not Eligible
+CITZ_0131,50,212154,Disabled,Female,Disability Welfare Scheme
+CITZ_0132,43,415538,Senior,Male,Not Eligible
+CITZ_0133,30,270434,Disabled,Male,Disability Welfare Scheme
+CITZ_0134,57,348375,Senior,Female,Not Eligible
+CITZ_0135,53,487112,Student,Female,Not Eligible
+CITZ_0136,36,160196,Disabled,Female,Disability Welfare Scheme
+CITZ_0137,47,281623,Disabled,Male,Disability Welfare Scheme
+CITZ_0138,50,298085,Farmer,Male,Farmer Income Support Scheme
+CITZ_0139,36,320245,General,Female,Not Eligible
+CITZ_0140,23,479089,Farmer,Female,Not Eligible
+CITZ_0141,32,472871,Farmer,Male,Not Eligible
+CITZ_0142,19,74229,Farmer,Female,Low Income Household Assistance
+CITZ_0143,57,495507,Student,Female,Not Eligible
+CITZ_0144,44,380178,General,Male,Not Eligible
+CITZ_0145,63,415090,Disabled,Female,Disability Welfare Scheme
+CITZ_0146,43,177918,Farmer,Male,Farmer Income Support Scheme
+CITZ_0147,75,443721,Student,Female,Not Eligible
+CITZ_0148,32,142215,General,Female,Low Income Household Assistance
+CITZ_0149,21,342241,Farmer,Male,Not Eligible
+CITZ_0150,47,119908,Disabled,Female,Disability Welfare Scheme
+CITZ_0151,78,445968,Disabled,Female,Disability Welfare Scheme
+CITZ_0152,71,337242,Disabled,Male,Disability Welfare Scheme
+CITZ_0153,65,298866,Disabled,Female,Disability Welfare Scheme
+CITZ_0154,66,179624,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0155,58,175433,Senior,Female,Not Eligible
+CITZ_0156,22,424103,Senior,Male,Not Eligible
+CITZ_0157,35,226080,Senior,Male,Not Eligible
+CITZ_0158,26,129078,Farmer,Female,Farmer Income Support Scheme
+CITZ_0159,62,130113,Farmer,Male,Senior Citizen Pension Scheme
+CITZ_0160,44,263699,Senior,Female,Not Eligible
+CITZ_0161,44,82645,Farmer,Female,Farmer Income Support Scheme
+CITZ_0162,42,453594,General,Male,Not Eligible
+CITZ_0163,72,451392,General,Female,Not Eligible
+CITZ_0164,48,53091,Senior,Female,Low Income Household Assistance
+CITZ_0165,66,254465,Disabled,Male,Disability Welfare Scheme
+CITZ_0166,49,165040,Senior,Female,Not Eligible
+CITZ_0167,49,65217,Disabled,Female,Disability Welfare Scheme
+CITZ_0168,60,406065,Disabled,Male,Disability Welfare Scheme
+CITZ_0169,71,295047,Farmer,Male,Not Eligible
+CITZ_0170,76,256580,General,Male,Not Eligible
+CITZ_0171,23,386985,Disabled,Male,Disability Welfare Scheme
+CITZ_0172,73,292062,Farmer,Male,Not Eligible
+CITZ_0173,34,248759,Senior,Male,Not Eligible
+CITZ_0174,47,221361,Senior,Female,Not Eligible
+CITZ_0175,35,444269,Disabled,Female,Disability Welfare Scheme
+CITZ_0176,71,92942,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0177,65,332810,Student,Female,Not Eligible
+CITZ_0178,32,390862,Student,Male,Not Eligible
+CITZ_0179,66,66268,Farmer,Male,Senior Citizen Pension Scheme
+CITZ_0180,71,60684,General,Male,Senior Citizen Pension Scheme
+CITZ_0181,33,116176,Disabled,Male,Disability Welfare Scheme
+CITZ_0182,54,164276,Disabled,Female,Disability Welfare Scheme
+CITZ_0183,67,243407,Farmer,Male,Not Eligible
+CITZ_0184,67,479549,Farmer,Female,Not Eligible
+CITZ_0185,24,353397,Student,Female,Not Eligible
+CITZ_0186,54,405125,Disabled,Female,Disability Welfare Scheme
+CITZ_0187,78,424873,Farmer,Male,Not Eligible
+CITZ_0188,55,412080,Farmer,Male,Not Eligible
+CITZ_0189,62,455002,Senior,Male,Not Eligible
+CITZ_0190,68,346711,Student,Female,Not Eligible
+CITZ_0191,52,274593,Senior,Male,Not Eligible
+CITZ_0192,50,389499,Senior,Male,Not Eligible
+CITZ_0193,72,270231,Disabled,Male,Disability Welfare Scheme
+CITZ_0194,45,239890,Disabled,Male,Disability Welfare Scheme
+CITZ_0195,45,142346,General,Female,Low Income Household Assistance
+CITZ_0196,57,473729,General,Female,Not Eligible
+CITZ_0197,47,278366,General,Female,Not Eligible
+CITZ_0198,38,496542,Farmer,Male,Not Eligible
+CITZ_0199,35,286350,Farmer,Female,Farmer Income Support Scheme
+CITZ_0200,54,369989,Disabled,Female,Disability Welfare Scheme
+CITZ_0201,19,309158,Senior,Male,Not Eligible
+CITZ_0202,49,161211,Senior,Female,Not Eligible
+CITZ_0203,39,196621,General,Female,Not Eligible
+CITZ_0204,53,55322,General,Male,Low Income Household Assistance
+CITZ_0205,23,176540,Disabled,Female,Disability Welfare Scheme
+CITZ_0206,53,447496,Farmer,Female,Not Eligible
+CITZ_0207,59,423210,Disabled,Female,Disability Welfare Scheme
+CITZ_0208,68,59040,Student,Female,Senior Citizen Pension Scheme
+CITZ_0209,32,262022,Farmer,Female,Farmer Income Support Scheme
+CITZ_0210,60,354902,Senior,Female,Not Eligible
+CITZ_0211,53,328355,Senior,Female,Not Eligible
+CITZ_0212,65,338562,Senior,Female,Not Eligible
+CITZ_0213,62,287893,Senior,Female,Not Eligible
+CITZ_0214,34,170868,Student,Male,Not Eligible
+CITZ_0215,38,112681,General,Male,Low Income Household Assistance
+CITZ_0216,30,163447,Disabled,Female,Disability Welfare Scheme
+CITZ_0217,64,359113,General,Female,Not Eligible
+CITZ_0218,80,102704,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0219,32,239205,Farmer,Female,Farmer Income Support Scheme
+CITZ_0220,18,421205,General,Male,Not Eligible
+CITZ_0221,35,73863,Student,Female,Low Income Household Assistance
+CITZ_0222,62,116206,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0223,73,56430,General,Female,Senior Citizen Pension Scheme
+CITZ_0224,48,300984,Disabled,Female,Disability Welfare Scheme
+CITZ_0225,29,76936,Senior,Female,Low Income Household Assistance
+CITZ_0226,25,481025,Student,Female,Not Eligible
+CITZ_0227,49,88840,General,Male,Low Income Household Assistance
+CITZ_0228,27,128222,General,Female,Low Income Household Assistance
+CITZ_0229,23,180123,Student,Female,Student Scholarship Scheme
+CITZ_0230,56,362542,General,Male,Not Eligible
+CITZ_0231,67,323978,Disabled,Female,Disability Welfare Scheme
+CITZ_0232,76,282113,Senior,Female,Not Eligible
+CITZ_0233,37,348125,General,Male,Not Eligible
+CITZ_0234,57,438019,Student,Male,Not Eligible
+CITZ_0235,58,160637,Senior,Male,Not Eligible
+CITZ_0236,28,175758,Farmer,Male,Farmer Income Support Scheme
+CITZ_0237,28,51402,Disabled,Female,Disability Welfare Scheme
+CITZ_0238,62,361328,Disabled,Female,Disability Welfare Scheme
+CITZ_0239,20,171360,Senior,Female,Not Eligible
+CITZ_0240,62,288043,Student,Male,Not Eligible
+CITZ_0241,77,188702,General,Male,Senior Citizen Pension Scheme
+CITZ_0242,45,110175,General,Male,Low Income Household Assistance
+CITZ_0243,59,128113,Senior,Male,Low Income Household Assistance
+CITZ_0244,22,81267,Farmer,Female,Farmer Income Support Scheme
+CITZ_0245,56,442669,General,Female,Not Eligible
+CITZ_0246,46,115197,Disabled,Female,Disability Welfare Scheme
+CITZ_0247,62,261030,Senior,Female,Not Eligible
+CITZ_0248,46,92174,General,Male,Low Income Household Assistance
+CITZ_0249,74,276507,Senior,Female,Not Eligible
+CITZ_0250,19,97881,Farmer,Male,Low Income Household Assistance
+CITZ_0251,66,402469,Senior,Male,Not Eligible
+CITZ_0252,66,446502,Farmer,Female,Not Eligible
+CITZ_0253,51,391578,Disabled,Female,Disability Welfare Scheme
+CITZ_0254,29,356881,Disabled,Female,Disability Welfare Scheme
+CITZ_0255,80,97837,Disabled,Female,Senior Citizen Pension Scheme
+CITZ_0256,44,224749,Senior,Male,Not Eligible
+CITZ_0257,72,134318,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0258,62,309768,Senior,Female,Not Eligible
+CITZ_0259,70,448720,General,Male,Not Eligible
+CITZ_0260,47,96168,Senior,Female,Low Income Household Assistance
+CITZ_0261,38,110776,Disabled,Male,Disability Welfare Scheme
+CITZ_0262,60,334475,Disabled,Female,Disability Welfare Scheme
+CITZ_0263,21,148347,General,Female,Low Income Household Assistance
+CITZ_0264,57,446594,Disabled,Female,Disability Welfare Scheme
+CITZ_0265,66,77059,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0266,53,118688,Senior,Female,Low Income Household Assistance
+CITZ_0267,74,416084,Disabled,Male,Disability Welfare Scheme
+CITZ_0268,19,380313,General,Male,Not Eligible
+CITZ_0269,63,133035,Senior,Male,Senior Citizen Pension Scheme
+CITZ_0270,53,263904,Student,Male,Not Eligible
+CITZ_0271,71,109486,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0272,59,486282,Farmer,Female,Not Eligible
+CITZ_0273,77,425706,Senior,Female,Not Eligible
+CITZ_0274,44,487635,Disabled,Female,Disability Welfare Scheme
+CITZ_0275,33,289487,General,Male,Not Eligible
+CITZ_0276,42,149934,General,Male,Low Income Household Assistance
+CITZ_0277,73,86600,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0278,39,462990,General,Female,Not Eligible
+CITZ_0279,70,51344,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0280,71,357724,General,Female,Not Eligible
+CITZ_0281,73,127906,Disabled,Female,Senior Citizen Pension Scheme
+CITZ_0282,40,224294,General,Female,Not Eligible
+CITZ_0283,47,218704,Farmer,Male,Farmer Income Support Scheme
+CITZ_0284,54,250787,Farmer,Female,Farmer Income Support Scheme
+CITZ_0285,20,216816,Disabled,Female,Disability Welfare Scheme
+CITZ_0286,42,397964,Farmer,Female,Not Eligible
+CITZ_0287,79,69408,Farmer,Female,Senior Citizen Pension Scheme
+CITZ_0288,73,102619,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0289,51,289561,Student,Male,Not Eligible
+CITZ_0290,44,393293,Farmer,Male,Not Eligible
+CITZ_0291,48,459744,Senior,Female,Not Eligible
+CITZ_0292,57,413176,Disabled,Male,Disability Welfare Scheme
+CITZ_0293,72,222262,General,Female,Not Eligible
+CITZ_0294,79,216021,Disabled,Male,Disability Welfare Scheme
+CITZ_0295,57,85872,Farmer,Female,Farmer Income Support Scheme
+CITZ_0296,32,441520,Student,Female,Not Eligible
+CITZ_0297,80,101612,Student,Female,Senior Citizen Pension Scheme
+CITZ_0298,28,413856,Senior,Male,Not Eligible
+CITZ_0299,20,220065,Student,Female,Student Scholarship Scheme
+CITZ_0300,40,246524,Disabled,Male,Disability Welfare Scheme
+CITZ_0301,33,328484,Disabled,Male,Disability Welfare Scheme
+CITZ_0302,28,141786,Student,Female,Women Education Support Scheme
+CITZ_0303,57,408159,Farmer,Female,Not Eligible
+CITZ_0304,76,355742,Farmer,Male,Not Eligible
+CITZ_0305,47,384445,Senior,Female,Not Eligible
+CITZ_0306,34,399616,Student,Female,Not Eligible
+CITZ_0307,75,200801,General,Male,Not Eligible
+CITZ_0308,22,281593,Senior,Female,Not Eligible
+CITZ_0309,58,272460,Senior,Female,Not Eligible
+CITZ_0310,72,208398,Farmer,Female,Not Eligible
+CITZ_0311,72,303340,Student,Male,Not Eligible
+CITZ_0312,42,349852,Senior,Female,Not Eligible
+CITZ_0313,62,204785,Student,Female,Not Eligible
+CITZ_0314,35,54245,General,Male,Low Income Household Assistance
+CITZ_0315,76,367931,Disabled,Female,Disability Welfare Scheme
+CITZ_0316,67,468832,Farmer,Female,Not Eligible
+CITZ_0317,32,383771,Farmer,Female,Not Eligible
+CITZ_0318,61,446140,Farmer,Male,Not Eligible
+CITZ_0319,75,378968,Student,Female,Not Eligible
+CITZ_0320,68,281118,Student,Female,Not Eligible
+CITZ_0321,64,118897,Student,Female,Senior Citizen Pension Scheme
+CITZ_0322,38,441895,Disabled,Male,Disability Welfare Scheme
+CITZ_0323,30,119289,General,Female,Low Income Household Assistance
+CITZ_0324,51,313084,Senior,Male,Not Eligible
+CITZ_0325,34,482374,Disabled,Female,Disability Welfare Scheme
+CITZ_0326,65,227584,Student,Female,Not Eligible
+CITZ_0327,79,89478,Farmer,Male,Senior Citizen Pension Scheme
+CITZ_0328,73,404588,Disabled,Female,Disability Welfare Scheme
+CITZ_0329,23,464545,Disabled,Male,Disability Welfare Scheme
+CITZ_0330,34,331318,Student,Female,Not Eligible
+CITZ_0331,41,402755,Senior,Female,Not Eligible
+CITZ_0332,70,384783,Senior,Male,Not Eligible
+CITZ_0333,61,172590,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0334,57,344339,Senior,Male,Not Eligible
+CITZ_0335,59,83143,Disabled,Female,Disability Welfare Scheme
+CITZ_0336,59,264064,Student,Male,Not Eligible
+CITZ_0337,20,69509,Senior,Female,Low Income Household Assistance
+CITZ_0338,25,100956,Farmer,Male,Farmer Income Support Scheme
+CITZ_0339,42,287839,Senior,Female,Not Eligible
+CITZ_0340,55,439162,Farmer,Female,Not Eligible
+CITZ_0341,59,101915,Disabled,Female,Disability Welfare Scheme
+CITZ_0342,78,196664,Student,Female,Senior Citizen Pension Scheme
+CITZ_0343,31,282460,Disabled,Male,Disability Welfare Scheme
+CITZ_0344,72,240151,Student,Female,Not Eligible
+CITZ_0345,52,388074,Senior,Male,Not Eligible
+CITZ_0346,43,194641,Farmer,Male,Farmer Income Support Scheme
+CITZ_0347,78,494613,Disabled,Male,Disability Welfare Scheme
+CITZ_0348,60,161204,General,Male,Senior Citizen Pension Scheme
+CITZ_0349,21,462506,Senior,Male,Not Eligible
+CITZ_0350,26,462603,General,Male,Not Eligible
+CITZ_0351,22,485063,General,Male,Not Eligible
+CITZ_0352,55,163220,Farmer,Female,Farmer Income Support Scheme
+CITZ_0353,67,127360,General,Male,Senior Citizen Pension Scheme
+CITZ_0354,35,125858,Farmer,Female,Farmer Income Support Scheme
+CITZ_0355,69,141486,Student,Male,Senior Citizen Pension Scheme
+CITZ_0356,26,57791,Senior,Male,Low Income Household Assistance
+CITZ_0357,55,219749,Student,Male,Not Eligible
+CITZ_0358,34,77472,Farmer,Female,Farmer Income Support Scheme
+CITZ_0359,51,109584,Student,Female,Low Income Household Assistance
+CITZ_0360,46,457904,Senior,Male,Not Eligible
+CITZ_0361,46,314156,Farmer,Male,Not Eligible
+CITZ_0362,64,460636,General,Female,Not Eligible
+CITZ_0363,47,387295,Student,Male,Not Eligible
+CITZ_0364,48,494228,Disabled,Female,Disability Welfare Scheme
+CITZ_0365,61,106603,Disabled,Female,Senior Citizen Pension Scheme
+CITZ_0366,22,92357,Senior,Male,Low Income Household Assistance
+CITZ_0367,22,116160,Senior,Female,Low Income Household Assistance
+CITZ_0368,42,363205,General,Female,Not Eligible
+CITZ_0369,47,315054,General,Female,Not Eligible
+CITZ_0370,24,465810,Student,Male,Not Eligible
+CITZ_0371,45,286744,Farmer,Female,Farmer Income Support Scheme
+CITZ_0372,39,483805,Disabled,Female,Disability Welfare Scheme
+CITZ_0373,44,432527,Student,Female,Not Eligible
+CITZ_0374,45,213852,Senior,Female,Not Eligible
+CITZ_0375,79,130026,Disabled,Male,Senior Citizen Pension Scheme
+CITZ_0376,23,486088,Student,Male,Not Eligible
+CITZ_0377,45,100627,Senior,Male,Low Income Household Assistance
+CITZ_0378,53,81447,General,Female,Low Income Household Assistance
+CITZ_0379,60,114084,Disabled,Female,Senior Citizen Pension Scheme
+CITZ_0380,73,398830,Disabled,Male,Disability Welfare Scheme
+CITZ_0381,79,200800,General,Female,Not Eligible
+CITZ_0382,40,104316,General,Male,Low Income Household Assistance
+CITZ_0383,27,394318,Disabled,Male,Disability Welfare Scheme
+CITZ_0384,72,106737,Senior,Female,Senior Citizen Pension Scheme
+CITZ_0385,25,449824,Senior,Male,Not Eligible
+CITZ_0386,69,274978,General,Male,Not Eligible
+CITZ_0387,56,394893,Senior,Male,Not Eligible
+CITZ_0388,29,193272,Senior,Female,Not Eligible
+CITZ_0389,40,53201,Farmer,Male,Farmer Income Support Scheme
+CITZ_0390,54,394637,Disabled,Male,Disability Welfare Scheme
+CITZ_0391,27,438481,Student,Male,Not Eligible
+CITZ_0392,65,328125,Farmer,Female,Not Eligible
+CITZ_0393,44,287841,Senior,Male,Not Eligible
+CITZ_0394,41,213387,Senior,Male,Not Eligible
+CITZ_0395,74,77582,Farmer,Male,Senior Citizen Pension Scheme
+CITZ_0396,66,373925,Student,Male,Not Eligible
+CITZ_0397,35,282318,Disabled,Female,Disability Welfare Scheme
+CITZ_0398,56,281758,Disabled,Female,Disability Welfare Scheme
+CITZ_0399,31,445807,General,Male,Not Eligible
+CITZ_0400,40,275398,Student,Female,Not Eligible
